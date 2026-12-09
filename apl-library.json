@@ -1,20 +1,20 @@
 {
-  "name": "sanwa_sf_devtools",
-  "package": "sanwa-sf-devtools",
-  "version": "1.0.0",
-  "title": "مكتبة sanwa_sf_devtools — مكتبة sf_devtools للغة APL للغة APL",
-  "description": "مكتبة sf_devtools للغة APL. كلمات عربية للغة APL تلف حزمة sf_devtools.",
-  "entry": "sanwa_sf_devtools_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sanwa-sf-devtools"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sanwa_sf_devtools"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sanwa_sf_devtools"
+ "name": "sanwa_sf_devtools",
+ "package": "sanwa-sf-devtools",
+ "version": "1.0.0",
+ "title": "مكتبة sanwa_sf_devtools للغة APL",
+ "description": "مكتبة sf_devtools للغة APL. كلمات عربية للغة APL تلف حزمة sf_devtools.",
+ "entry": "sanwa_sf_devtools_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sanwa-sf-devtools"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sanwa_sf_devtools"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sanwa_sf_devtools"
 }
